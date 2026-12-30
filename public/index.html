@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>霍格沃茨秘典 · 哈利·波特综合百科全书</title>
+  <meta name="description" content="系统梳理哈利·波特完整故事时间线、互动人物关系星图、74道核心魔咒典籍、死亡圣器与七大魂器档案、霍格沃茨四大学院、地理志、魔药与神奇生物的中文综合百科全书。" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23F5EFE2'/%3E%3Cpolygon points='20,6 33,31 7,31' fill='none' stroke='%239A7024' stroke-width='2.4' stroke-linejoin='round'/%3E%3Ccircle cx='20' cy='22.5' r='7.5' fill='none' stroke='%239A7024' stroke-width='2.2'/%3E%3Cline x1='20' y1='6' x2='20' y2='31' stroke='%237C1D1D' stroke-width='2.2'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css?v=2" />
+</head>
+<body>
+  <header class="masthead" role="banner">
+    <div class="masthead-inner">
+      <button type="button" class="brand-btn" data-nav="overview" aria-label="返回霍格沃茨秘典总览">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.4" opacity="0.55" />
+          <polygon points="20,6 32,30 8,30" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+          <circle cx="20" cy="22" r="7.2" stroke="currentColor" stroke-width="1.7" />
+          <line x1="20" y1="6" x2="20" y2="30" stroke="currentColor" stroke-width="1.7" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-title">霍格沃茨秘典</span>
+          <span class="brand-sub">Wizarding Archive</span>
+        </span>
+      </button>
+
+      <nav class="primary-nav" aria-label="百科全书卷宗导航">
+        <button type="button" class="nav-tab active" data-nav="overview" id="nav-overview">总览</button>
+        <button type="button" class="nav-tab" data-nav="timeline" id="nav-timeline">时间线</button>
+        <button type="button" class="nav-tab" data-nav="characters" id="nav-characters">人物关系网</button>
+        <button type="button" class="nav-tab" data-nav="spells" id="nav-spells">咒语大全</button>
+        <button type="button" class="nav-tab" data-nav="artifacts" id="nav-artifacts">神器圣器</button>
+        <button type="button" class="nav-tab" data-nav="world" id="nav-world">世界志</button>
+        <button type="button" class="nav-tab" data-nav="compendium" id="nav-compendium">魔药生物</button>
+      </nav>
+
+      <div class="masthead-tools">
+        <div class="global-search-wrap">
+          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.65" y1="16.65" x2="21" y2="21" />
+          </svg>
+          <input
+            type="search"
+            id="global-search-input"
+            class="global-search-input"
+            placeholder="检索全书词条…"
+            autocomplete="off"
+            aria-label="检索全书词条"
+          />
+          <span class="search-kbd" aria-hidden="true">/</span>
+          <div id="global-search-results" class="search-results-panel" hidden role="listbox" aria-label="检索结果"></div>
+        </div>
+
+        <button type="button" id="theme-toggle-btn" class="theme-toggle" aria-label="切换阅读主题">
+          <svg class="theme-icon" id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+          <span class="theme-label" id="theme-label">禁书区烛光</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content" id="main-content">
+    <!-- ========== 卷首总览 ========== -->
+    <section id="section-overview" class="enc-section active" aria-labelledby="overview-h1">
+      <article class="hero-folio">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">ARCHIVE · BC 382 — AD 2017</p>
+          <h1 class="hero-heading" id="overview-h1">哈利·波特<br />综合百科全书</h1>
+          <p class="hero-lead">
+            自公元前382年奥利凡德家族制杖起源，至2017年九又四分之三站台新的出发——谨依原著七卷及正史设定，系统典藏完整纪年时间线、互动人物关系星图、七十四道核心魔咒、死亡圣器与魂器全览、四大学院地理志以及魔药神奇生物图鉴。
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn-primary" data-nav="timeline">展开完整时间线</button>
+            <button type="button" class="btn-secondary" data-nav="characters">探索人物关系星图</button>
+          </div>
+        </div>
+        <figure class="hero-plate-wrap">
+          <img src="./assets/hero_hogwarts.svg" alt="暮色黑湖畔霍格沃茨城堡复古铜版画插图" />
+          <figcaption class="plate-caption">
+            <span>图版 I · 黑湖暮色与霍格沃茨城堡</span>
+            <span>苏格兰高地</span>
+          </figcaption>
+        </figure>
+      </article>
+
+      <div id="census-strip" class="census-strip" aria-label="百科馆藏统计"></div>
+
+      <div class="volumes-grid" id="volumes-grid" aria-label="六大典藏卷宗"></div>
+
+      <article class="lore-discovery" aria-label="随机秘闻发现">
+        <img src="./assets/grimoire_crest.svg" alt="黄铜星盘、凤凰尾羽、羽毛笔与典籍徽章插图" class="lore-crest-img" />
+        <div>
+          <p class="lore-body-label">随机典籍摘录 · Curiosities</p>
+          <h2 class="lore-title" id="lore-title">点击翻阅随机秘闻</h2>
+          <p class="lore-text" id="lore-text"></p>
+          <div class="lore-actions">
+            <button type="button" class="btn-secondary" id="lore-shuffle-btn">再翻一页秘闻</button>
+            <button type="button" class="btn-primary" id="lore-open-btn">查看完整档案</button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========== 卷一：完整故事时间线 ========== -->
+    <section id="section-timeline" class="enc-section" aria-labelledby="timeline-h2">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Volume I · Chronology</p>
+          <h2 class="section-title" id="timeline-h2">完整故事时间线</h2>
+          <p class="section-desc">横跨两千余年魔法史与霍格沃茨七学年正传，支持按纪元、事件类别筛选，并附七大魂器制作与销毁全景对照表。</p>
+        </div>
+        <div class="sub-tabs" role="tablist" aria-label="时间线视图切换">
+          <button type="button" class="sub-tab-btn active" data-tl-view="events" id="tl-tab-events" role="tab" aria-selected="true">纪年大事记</button>
+          <button type="button" class="sub-tab-btn" data-tl-view="horcruxes" id="tl-tab-horcruxes" role="tab" aria-selected="false">七大魂器全景表</button>
+        </div>
+      </div>
+
+      <div id="timeline-events-view">
+        <div class="filter-bar">
+          <div class="pill-group" id="era-filter-pills" role="group" aria-label="按纪元筛选"></div>
+        </div>
+        <div class="filter-bar">
+          <div class="pill-group" id="event-cat-pills" role="group" aria-label="按事件类别筛选"></div>
+          <input type="search" id="timeline-search-input" class="filter-input" placeholder="筛选年份、地点或事件关键词…" aria-label="筛选时间线事件" />
+        </div>
+        <div id="timeline-list" class="timeline-rail" aria-live="polite"></div>
+      </div>
+
+      <div id="timeline-horcruxes-view" hidden>
+        <div class="table-wrap">
+          <table class="archival-table" aria-label="伏地魔七大魂器制作与销毁全景表">
+            <thead>
+              <tr>
+                <th>制作顺序</th>
+                <th>魂器名称</th>
+                <th>制作献祭</th>
+                <th>制作年份</th>
+                <th>藏匿位置</th>
+                <th>销毁者</th>
+                <th>销毁武器</th>
+                <th>销毁时间</th>
+              </tr>
+            </thead>
+            <tbody id="horcrux-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 卷二：人物关系网 ========== -->
+    <section id="section-characters" class="enc-section" aria-labelledby="characters-h2">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Volume II · Dramatis Personae</p>
+          <h2 class="section-title" id="characters-h2">人物关系网与角色档案</h2>
+          <p class="section-desc">囊括四十三位核心人物与近百条命运羁绊。可自由拖拽、缩放关系星图，点击任意节点聚焦其关系圈并展开详细档案。</p>
+        </div>
+        <div class="sub-tabs" role="tablist" aria-label="人物视图切换">
+          <button type="button" class="sub-tab-btn active" data-char-view="graph" id="char-tab-graph" role="tab" aria-selected="true">互动关系星图</button>
+          <button type="button" class="sub-tab-btn" data-char-view="directory" id="char-tab-directory" role="tab" aria-selected="false">人物档案名录</button>
+        </div>
+      </div>
+
+      <div id="characters-graph-view" class="graph-shell">
+        <div class="graph-toolbar">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <label class="sr-only" for="graph-char-select">定位人物</label>
+            <select id="graph-char-select" class="filter-select" aria-label="选择并定位人物">
+              <option value="">快速定位人物节点…</option>
+            </select>
+            <button type="button" class="btn-secondary" style="padding:6px 12px;font-size:0.82rem;" id="graph-ego-toggle" aria-pressed="false">仅看当前关系圈</button>
+            <button type="button" class="btn-secondary" style="padding:6px 12px;font-size:0.82rem;" id="graph-clear-focus">显示全图</button>
+          </div>
+          <span style="font-size:0.8rem;color:var(--ink-muted);" id="graph-status-label">拖动空白处平移 · 滚轮缩放 · 点击节点查阅档案</span>
+        </div>
+
+        <div class="graph-filter-row" aria-label="阵营与关系筛选">
+          <strong style="color:var(--ink-primary);">阵营：</strong>
+          <div id="graph-faction-filters" style="display:flex;flex-wrap:wrap;gap:10px;"></div>
+          <span style="color:var(--border-strong);" aria-hidden="true">|</span>
+          <strong style="color:var(--ink-primary);">关系：</strong>
+          <div id="graph-relation-filters" style="display:flex;flex-wrap:wrap;gap:10px;"></div>
+        </div>
+
+        <div class="graph-stage-wrap" id="relationship-graph-stage">
+          <svg id="relationship-svg" role="img" aria-label="哈利·波特人物关系交互星图"></svg>
+          <div class="graph-tooltip" id="graph-tooltip" hidden></div>
+          <div class="graph-focus-hint" id="graph-focus-hint">当前展示全部阵营关系网络，点击任意人物节点即可聚焦查看其全部羁绊。</div>
+          <div class="graph-zoom-controls" aria-label="画布缩放控制">
+            <button type="button" class="graph-ctrl-btn" id="graph-zoom-in" title="放大" aria-label="放大关系图">+</button>
+            <button type="button" class="graph-ctrl-btn" id="graph-zoom-out" title="缩小" aria-label="缩小关系图">−</button>
+            <button type="button" class="graph-ctrl-btn" id="graph-zoom-reset" title="居中重置" aria-label="居中重置关系图">↺</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="characters-directory-view" hidden>
+        <div class="filter-bar">
+          <div class="pill-group" id="char-faction-pills" role="group" aria-label="按阵营筛选人物"></div>
+          <select id="char-house-select" class="filter-select" aria-label="按学院筛选人物">
+            <option value="all">全部学院</option>
+            <option value="格兰芬多">格兰芬多</option>
+            <option value="斯莱特林">斯莱特林</option>
+            <option value="拉文克劳">拉文克劳</option>
+            <option value="赫奇帕奇">赫奇帕奇</option>
+            <option value="other">其他 / 无学院</option>
+          </select>
+          <input type="search" id="char-search-input" class="filter-input" placeholder="检索姓名、守护神、魔杖…" aria-label="检索人物" />
+        </div>
+        <div id="characters-grid" class="card-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ========== 卷三：咒语大全 ========== -->
+    <section id="section-spells" class="enc-section" aria-labelledby="spells-h2">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Volume III · Standard Book of Spells</p>
+          <h2 class="section-title" id="spells-h2">咒语典籍大全</h2>
+          <p class="section-desc">收录七十四道原著经典魔咒，附拉丁词源、发音指引、杖光色泽与反咒解析；点击“试施此咒”即可模拟释放对应的杖尖光波。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar">
+        <div class="pill-group" id="spell-cat-pills" role="group" aria-label="按咒语分类筛选"></div>
+        <select id="spell-diff-select" class="filter-select" aria-label="按难度筛选咒语">
+          <option value="all">全部难度</option>
+          <option value="基础">基础</option>
+          <option value="进阶">进阶</option>
+          <option value="高阶">高阶</option>
+          <option value="禁忌">禁忌</option>
+        </select>
+        <input type="search" id="spell-search-input" class="filter-input" placeholder="检索中文咒名、拉丁念咒或功效…" aria-label="检索咒语" />
+      </div>
+
+      <div id="spells-grid" class="card-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- ========== 卷四：神器与死亡圣器 ========== -->
+    <section id="section-artifacts" class="enc-section" aria-labelledby="artifacts-h2">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Volume IV · Relics &amp; Wands</p>
+          <h2 class="section-title" id="artifacts-h2">神器、圣器与著名魔杖</h2>
+          <p class="section-desc">细览传说中的死亡圣器、七件魂器、四巨头遗物与奥利凡德魔杖名录，探索老魔杖效忠传承链与活点地图隐秘口令。</p>
+        </div>
+      </div>
+
+      <div class="relics-showcase">
+        <figure class="relics-plate-card">
+          <img src="./assets/relics_plate.svg" alt="老魔杖、复活石戒指、隐形衣、格兰芬多宝剑与斯莱特林挂坠盒博物图版" />
+          <figcaption class="plate-caption">
+            <span>图版 II · 圣器与创始人遗物博物志</span>
+            <span>秘典收藏</span>
+          </figcaption>
+        </figure>
+
+        <div class="hallows-interactive" aria-label="死亡圣器三合一符号交互图解">
+          <div>
+            <p class="section-kicker" style="margin-bottom:4px;">死亡圣器图解 · 轻触符号部件</p>
+            <h3 class="card-title" style="font-size:1.2rem;margin-bottom:12px;">The Deathly Hallows</h3>
+            <div class="hallows-stage">
+              <svg class="hallows-svg" viewBox="0 0 180 180" role="img" aria-label="点击竖线老魔杖、圆环复活石或三角隐形衣查看详情">
+                <g class="hallow-group" data-hallow="invisibility_cloak" role="button" tabindex="0" aria-label="隐形衣">
+                  <polygon class="hallow-part hit-area" points="90,20 156,144 24,144" />
+                  <polygon class="hallow-part" points="90,20 156,144 24,144" />
+                </g>
+                <g class="hallow-group" data-hallow="resurrection_stone" role="button" tabindex="0" aria-label="复活石">
+                  <circle class="hallow-part hit-area hit-circle" cx="90" cy="106" r="38" />
+                  <circle class="hallow-part" cx="90" cy="106" r="38" />
+                </g>
+                <g class="hallow-group active" data-hallow="elder_wand" role="button" tabindex="0" aria-label="老魔杖">
+                  <line class="hallow-part hit-area" x1="90" y1="20" x2="90" y2="144" />
+                  <line class="hallow-part" x1="90" y1="20" x2="90" y2="144" />
+                </g>
+              </svg>
+              <div>
+                <h4 id="hallow-preview-title" style="font-family:var(--font-serif);margin:0 0 6px;font-size:1.05rem;">老魔杖（竖线）</h4>
+                <p id="hallow-preview-desc" style="font-size:0.86rem;color:var(--ink-secondary);margin:0 0 10px;line-height:1.6;"></p>
+                <button type="button" class="text-link-btn" id="hallow-open-drawer">展开圣器完整档案 →</button>
+              </div>
+            </div>
+          </div>
+          <p style="font-size:0.76rem;color:var(--ink-muted);margin:12px 0 0;">“若能同时拥有三件圣器，便成为死亡的主宰。”</p>
+        </div>
+      </div>
+
+      <section class="lineage-strip" aria-labelledby="elder-lineage-h3">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;align-items:baseline;">
+          <h3 class="card-title" id="elder-lineage-h3">老魔杖效忠权传承链</h3>
+          <span style="font-size:0.8rem;color:var(--ink-muted);">从安提俄克·佩弗利尔到哈利·波特（无需杀戮，缴械即可易主）</span>
+        </div>
+        <div class="lineage-track" id="elder-lineage-track"></div>
+      </section>
+
+      <section class="marauders-box" aria-label="活点地图秘密口令互动">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
+          <div>
+            <p class="section-kicker" style="margin-bottom:2px;">隐藏彩蛋 · The Marauder's Map</p>
+            <h3 class="card-title">活点地图 · 羊皮纸口令查验</h3>
+          </div>
+          <button type="button" class="btn-primary" id="marauders-toggle-btn">我庄严宣誓我没干好事</button>
+        </div>
+        <div class="marauders-parchment" id="marauders-content">
+          此刻它只是一张泛黄而空白的旧羊皮纸……请以魔杖轻点上方按钮，宣誓开启霍格沃茨秘密通道与四位制造者的留言。
+        </div>
+      </section>
+
+      <div class="filter-bar">
+        <div class="pill-group" id="artifact-cat-pills" role="group" aria-label="按神器类别筛选"></div>
+        <input type="search" id="artifact-search-input" class="filter-input" placeholder="检索神器名称、木材杖芯或持有人…" aria-label="检索神器" />
+      </div>
+
+      <div id="artifacts-grid" class="card-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- ========== 卷五：世界志 ========== -->
+    <section id="section-world" class="enc-section" aria-labelledby="world-h2">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Volume V · Gazetteer &amp; Houses</p>
+          <h2 class="section-title" id="world-h2">学院、组织与魔法地理志</h2>
+          <p class="section-desc">典藏霍格沃茨四大学院精神图腾、四大核心组织格局，以及贯穿全书的十四处标志性魔法地标。</p>
+        </div>
+      </div>
+
+      <h3 class="drawer-section-h" style="font-size:1.25rem;margin-top:0;">霍格沃茨四大学院</h3>
+      <div id="houses-grid" class="houses-grid"></div>
+
+      <h3 class="drawer-section-h" style="font-size:1.25rem;">魔法界四大组织</h3>
+      <div id="orgs-grid" class="orgs-grid"></div>
+
+      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin:28px 0 12px;border-bottom:1px solid var(--border-hairline);padding-bottom:8px;">
+        <h3 style="font-family:var(--font-serif);font-size:1.25rem;margin:0;">魔法世界重要地标（14处）</h3>
+        <select id="loc-type-select" class="filter-select" aria-label="按地标类型筛选"></select>
+      </div>
+      <div id="locations-grid" class="card-grid"></div>
+    </section>
+
+    <!-- ========== 卷六：魔药与神奇生物 ========== -->
+    <section id="section-compendium" class="enc-section" aria-labelledby="compendium-h2">
+      <div class="section-header">
+        <div>
+          <p class="section-kicker">Volume VI · Potions &amp; Fantastic Beasts</p>
+          <h2 class="section-title" id="compendium-h2">魔药典籍与神奇生物图鉴</h2>
+          <p class="section-desc">查阅十二剂关键魔药配方与功效，以及十四类神奇生物的魔法部分级（XXXXX — X）、习性与弱点档案。</p>
+        </div>
+        <div class="sub-tabs" role="tablist" aria-label="魔药生物切换">
+          <button type="button" class="sub-tab-btn active" data-comp-view="potions" id="comp-tab-potions" role="tab" aria-selected="true">魔药典籍（12）</button>
+          <button type="button" class="sub-tab-btn" data-comp-view="creatures" id="comp-tab-creatures" role="tab" aria-selected="false">神奇生物（14）</button>
+        </div>
+      </div>
+
+      <div id="comp-potions-view">
+        <div class="filter-bar">
+          <input type="search" id="potion-search-input" class="filter-input" placeholder="检索魔药名称、材料或功效…" aria-label="检索魔药" />
+        </div>
+        <div id="potions-grid" class="card-grid"></div>
+      </div>
+
+      <div id="comp-creatures-view" hidden>
+        <div class="filter-bar">
+          <div class="pill-group" id="creature-rating-pills" role="group" aria-label="按危险等级筛选">
+            <button type="button" class="pill-btn active" data-rating="all">全部等级</button>
+            <button type="button" class="pill-btn" data-rating="XXXXX">XXXXX（极危杀手）</button>
+            <button type="button" class="pill-btn" data-rating="XXXX">XXXX（危险难驯）</button>
+            <button type="button" class="pill-btn" data-rating="XXX">XXX（可应对）</button>
+          </div>
+          <input type="search" id="creature-search-input" class="filter-input" placeholder="检索生物名称、栖息地或弱点…" aria-label="检索神奇生物" />
+        </div>
+        <div id="creatures-grid" class="card-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-title">霍格沃茨秘典 · 魔法世界综合百科全书</div>
+    <div>谨依原著七卷及正史设定整理 · 译名采用人民文学出版社简体中文版</div>
+  </footer>
+
+  <!-- ========== 交叉引用滑出档案抽屉 ========== -->
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="detail-drawer" class="detail-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <div class="drawer-header">
+      <div class="drawer-nav-group">
+        <button type="button" id="drawer-back-btn" class="drawer-icon-btn" hidden>← 返回</button>
+        <span id="drawer-type-badge" class="meta-badge gold">档案</span>
+      </div>
+      <div class="drawer-nav-group">
+        <button type="button" id="drawer-locate-btn" class="drawer-icon-btn">定位所在卷宗</button>
+        <button type="button" id="drawer-close-btn" class="drawer-icon-btn" aria-label="关闭档案抽屉">关闭 ✕</button>
+      </div>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <script type="module" src="./js/app.js?v=2"></script>
+</body>
+</html>

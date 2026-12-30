@@ -1,0 +1,11 @@
+{
+  "name": "hogwarts-encyclopedia",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "霍格沃茨秘典 · 哈利·波特综合百科全书",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check public/js/app.js && node --check public/js/graph.js && node --check public/js/data/timeline.js && node --check public/js/data/characters.js && node --check public/js/data/spells.js && node --check public/js/data/artifacts.js && node --check public/js/data/world.js"
+  }
+}
